@@ -1,0 +1,6 @@
+{
+  "name": "ThermoField WBGT",
+  "description": "Live GPS Wet-Bulb Globe Temperature (WBGT) estimator with OHCOW heat and cold stress response controls and ACGIH work-rest scheduling.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
